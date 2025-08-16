@@ -1,0 +1,35 @@
+[
+  {"id": "1.1", "title": "Movement, jump, collisions", "status": "DONE", "priority": 1, "estimate_hours": 3},
+  {"id": "1.2", "title": "Inhale mechanic (aspirer ennemis/objets)", "status": "TODO", "priority": 2, "estimate_hours": 8},
+  {"id": "1.3", "title": "Attack / copy ability base", "status": "TODO", "priority": 3, "estimate_hours": 6},
+  {"id": "1.4", "title": "Camera & tilemap demo level", "status": "TODO", "priority": 4, "estimate_hours": 6},
+
+  {"id": "2.1", "title": "Split code into modules (main, player, world, entities, assets)", "status": "TODO", "priority": 1, "estimate_hours": 4},
+  {"id": "2.2", "title": "Add assets/ skeleton and placeholder sprites", "status": "DONE", "priority": 2, "estimate_hours": 2},
+  {"id": "2.3", "title": "Add requirements.txt and README.md", "status": "TODO", "priority": 3, "estimate_hours": 1},
+
+  {"id": "3.1", "title": "Add TMX level loader / JSON tilemap loader", "status": "TODO", "priority": 1, "estimate_hours": 4},
+  {"id": "3.2", "title": "Create tilesets and collision layers", "status": "TODO", "priority": 2, "estimate_hours": 3},
+  {"id": "3.3", "title": "Build 2 sample levels", "status": "TODO", "priority": 3, "estimate_hours": 4},
+
+  {"id": "4.1", "title": "Enemy base class and patrolling enemy", "status": "TODO", "priority": 1, "estimate_hours": 4},
+  {"id": "4.2", "title": "Hurt & death handling, drop items", "status": "TODO", "priority": 2, "estimate_hours": 3},
+  {"id": "4.3", "title": "Spawn points and simple waves", "status": "TODO", "priority": 3, "estimate_hours": 4},
+
+  {"id": "5.1", "title": "Inhale suction + swallow logic (pickup)", "status": "TODO", "priority": 1, "estimate_hours": 8},
+  {"id": "5.2", "title": "Copy powers framework (switchable states)", "status": "TODO", "priority": 2, "estimate_hours": 8},
+  {"id": "5.3", "title": "Specific copy abilities (Sword, Fire)", "status": "TODO", "priority": 3, "estimate_hours": 12},
+
+  {"id": "6.1", "title": "HUD (lives, power, score)", "status": "TODO", "priority": 1, "estimate_hours": 3},
+  {"id": "6.2", "title": "Particles, VFX, SFX", "status": "TODO", "priority": 2, "estimate_hours": 4},
+  {"id": "6.3", "title": "Menus, pause, transitions", "status": "TODO", "priority": 3, "estimate_hours": 4},
+
+  {"id": "7.1", "title": "Gamepad support & remapping UI", "status": "TODO", "priority": 1, "estimate_hours": 4},
+  {"id": "7.2", "title": "Input test harness", "status": "TODO", "priority": 2, "estimate_hours": 2},
+
+  {"id": "8.1", "title": "Smoke/unit tests for physics helpers", "status": "TODO", "priority": 1, "estimate_hours": 3},
+  {"id": "8.2", "title": "Profiling and performance budget", "status": "TODO", "priority": 2, "estimate_hours": 3},
+
+  {"id": "9.1", "title": "PyInstaller build spec & include assets", "status": "TODO", "priority": 1, "estimate_hours": 3},
+  {"id": "9.2", "title": "Release notes and usage README", "status": "TODO", "priority": 2, "estimate_hours": 2}
+]
